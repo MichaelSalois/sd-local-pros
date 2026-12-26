@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { Mail, MessageSquare, CheckCircle2 } from 'lucide-react';
 import { Breadcrumbs } from '@/components/ui';
+import { SITE_CONTACT_EMAIL } from '@/lib/contact';
 
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
@@ -98,7 +99,11 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h3 className="text-body font-semibold text-apple-black mb-1">Email</h3>
-                    <p className="text-body text-apple-gray-dark">hello@sdlocalpros.com</p>
+                    <p className="text-body text-apple-gray-dark">
+                      <a href={`mailto:${SITE_CONTACT_EMAIL}`} className="hover:text-apple-blue transition-colors">
+                        {SITE_CONTACT_EMAIL}
+                      </a>
+                    </p>
                     <p className="text-body-sm text-apple-gray-mid mt-1">We respond within 24 hours</p>
                   </div>
                 </div>
@@ -109,7 +114,12 @@ export default function ContactPage() {
                   <div>
                     <h3 className="text-body font-semibold text-apple-black mb-1">For Businesses</h3>
                     <p className="text-body text-apple-gray-dark">Interested in featured placement or partnership?</p>
-                    <p className="text-body-sm text-apple-gray-mid mt-1">Email us at partners@sdlocalpros.com</p>
+                    <p className="text-body-sm text-apple-gray-mid mt-1">
+                      Email us at{' '}
+                      <a href={`mailto:${SITE_CONTACT_EMAIL}`} className="hover:text-apple-blue transition-colors">
+                        {SITE_CONTACT_EMAIL}
+                      </a>
+                    </p>
                   </div>
                 </div>
               </div>
